@@ -1,0 +1,56 @@
+[
+  {
+    "servico": "vpn",
+    "nome": "VPN corporativa (Vértice Connect)",
+    "status": "degradado",
+    "incidente_id": "INC-2041",
+    "inicio": "2026-11-27 13:10",
+    "descricao": "Falhas intermitentes de autenticação no concentrador VPN-SP. Equipe de infraestrutura em tratamento.",
+    "previsao_normalizacao": "2026-11-27 19:00"
+  },
+  {
+    "servico": "email",
+    "nome": "E-mail corporativo",
+    "status": "operacional",
+    "incidente_id": null,
+    "inicio": null,
+    "descricao": null,
+    "previsao_normalizacao": null
+  },
+  {
+    "servico": "wifi",
+    "nome": "Wi-Fi corporativo (VERTICE-CORP)",
+    "status": "operacional",
+    "incidente_id": null,
+    "inicio": null,
+    "descricao": null,
+    "previsao_normalizacao": null
+  },
+  {
+    "servico": "impressao",
+    "nome": "Serviço de impressão",
+    "status": "operacional",
+    "incidente_id": null,
+    "inicio": null,
+    "descricao": null,
+    "previsao_normalizacao": null
+  },
+  {
+    "servico": "sso",
+    "nome": "Login único (SSO) e MFA",
+    "status": "operacional",
+    "incidente_id": null,
+    "inicio": null,
+    "descricao": null,
+    "previsao_normalizacao": null
+  },
+  {
+    "servico": "erp",
+    "nome": "Sistema ERP",
+    "status": "operacional",
+    "incidente_id": null,
+    "inicio": null,
+    "descricao": null,
+    "previsao_normalizacao": null
+  }
+]

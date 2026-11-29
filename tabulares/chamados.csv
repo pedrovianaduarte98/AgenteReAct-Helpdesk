@@ -1,0 +1,40 @@
+chamado_id,data_abertura,data_fechamento,usuario_id,categoria,prioridade,titulo,descricao,solucao,status
+CH-2001,2026-04-14 15:00,2026-04-16 10:00,U009,hardware,P3,Teclado com teclas falhando,Algumas teclas do notebook não respondem.,Teclado substituído (equipamento em garantia).,fechado
+CH-2002,2026-06-02 10:50,2026-06-02 12:20,U003,desempenho,P3,Notebook lento,Lentidão ao abrir aplicativos.,Limpeza de disco e reinício do equipamento.,fechado
+CH-2003,2026-06-09 08:00,2026-06-09 08:45,U006,desempenho,P3,Notebook lento,Lentidão ao abrir aplicativos.,Limpeza de disco e reinício do equipamento.,fechado
+CH-2004,2026-06-19 10:40,2026-06-19 11:25,U013,software,P4,Instalação de software aprovado,Solicita instalação de aplicativo da lista aprovada.,Instalado pela Central de Software.,fechado
+CH-2005,2026-06-22 15:00,2026-06-22 18:00,U004,vpn,P3,VPN erro 691,Cliente VPN exibe erro 691 ao conectar.,Senha expirada; redefinida e conexão restabelecida.,fechado
+CH-2006,2026-06-29 10:50,2026-06-29 11:35,U005,acesso_senha,P4,Senha expirada,Usuário informa que a senha expirou e não consegue entrar.,Orientado a redefinir pelo portal de autoatendimento.,fechado
+CH-2007,2026-06-29 13:20,2026-06-29 14:05,U018,email,P3,Caixa de e-mail cheia,Limite da caixa atingido.,Arquivamento de mensagens antigas.,fechado
+CH-2008,2026-06-30 16:20,2026-06-30 17:20,U016,desempenho,P3,Notebook lento,Lentidão ao abrir aplicativos.,Limpeza de disco e reinício do equipamento.,fechado
+CH-2009,2026-07-01 11:10,2026-07-01 11:40,U003,desempenho,P3,Notebook lento,Lentidão ao abrir aplicativos.,Limpeza de disco e reinício do equipamento.,fechado
+CH-2010,2026-07-13 15:00,2026-07-13 16:00,U008,impressora,P4,Impressora sem a pasta de rede,Usuário não encontra a impressora do andar.,Impressora adicionada pelo catálogo de impressoras.,fechado
+CH-2011,2026-07-21 16:30,2026-07-21 17:15,U014,desempenho,P3,Notebook lento,Lentidão ao abrir aplicativos.,Limpeza de disco e reinício do equipamento.,fechado
+CH-2012,2026-07-27 13:00,2026-07-27 13:30,U018,impressora,P3,Impressora não imprime,Documentos ficam na fila sem imprimir.,Reinício do spooler e remoção de jobs travados.,fechado
+CH-2013,2026-07-27 15:30,2026-07-27 17:00,U013,desempenho,P3,Notebook lento,Lentidão ao abrir aplicativos.,Limpeza de disco e reinício do equipamento.,fechado
+CH-2014,2026-08-03 11:10,2026-08-03 11:40,U008,acesso_senha,P4,Conta bloqueada após tentativas,Conta bloqueada após várias tentativas incorretas.,Aguardou o desbloqueio automático de 30 minutos.,fechado
+CH-2015,2026-08-03 16:40,2026-08-03 17:40,U010,impressora,P3,Impressora não imprime,Documentos ficam na fila sem imprimir.,Reinício do spooler e remoção de jobs travados.,fechado
+CH-2016,2026-08-10 09:20,2026-08-10 11:00,U007,wifi,P3,Wi-Fi cai na sala de reunião,Conexão Wi-Fi cai ao circular pelo 3º andar.,Orientada a reconectar à rede VERTICE-CORP.,fechado
+CH-2017,2026-08-10 16:10,2026-08-10 17:10,U012,email,P3,Outlook não sincroniza,Novas mensagens não aparecem no Outlook.,Recriação do perfil do Outlook.,fechado
+CH-2018,2026-08-14 09:10,2026-08-14 09:40,U006,acesso_senha,P4,Senha expirada,Usuário informa que a senha expirou e não consegue entrar.,Orientado a redefinir pelo portal de autoatendimento.,fechado
+CH-2019,2026-08-17 13:40,2026-08-17 14:25,U008,email,P3,Caixa de e-mail cheia,Limite da caixa atingido.,Arquivamento de mensagens antigas.,fechado
+CH-2020,2026-08-17 16:40,2026-08-17 17:25,U012,desempenho,P3,Notebook lento,Lentidão ao abrir aplicativos.,Limpeza de disco e reinício do equipamento.,fechado
+CH-2021,2026-08-19 14:50,2026-08-19 15:50,U001,vpn,P3,VPN erro 691,Cliente VPN exibe erro 691 ao conectar.,Senha expirada; redefinida e conexão restabelecida.,fechado
+CH-2022,2026-08-20 14:20,2026-08-20 14:50,U004,vpn,P3,VPN erro 691,Cliente VPN exibe erro 691 ao conectar.,Senha expirada; redefinida e conexão restabelecida.,fechado
+CH-2023,2026-08-28 12:00,2026-08-28 13:30,U020,acesso_senha,P4,Conta bloqueada após tentativas,Conta bloqueada após várias tentativas incorretas.,Aguardou o desbloqueio automático de 30 minutos.,fechado
+CH-2024,2026-09-01 11:10,2026-09-01 14:10,U001,desempenho,P3,Notebook lento,Lentidão ao abrir aplicativos.,Limpeza de disco e reinício do equipamento.,fechado
+CH-2025,2026-09-02 10:20,2026-09-02 11:20,U020,impressora,P4,Impressora sem a pasta de rede,Usuário não encontra a impressora do andar.,Impressora adicionada pelo catálogo de impressoras.,fechado
+CH-2026,2026-09-07 14:40,2026-09-07 16:10,U001,desempenho,P3,Notebook lento,Lentidão ao abrir aplicativos.,Limpeza de disco e reinício do equipamento.,fechado
+CH-2027,2026-09-14 08:50,2026-09-14 09:05,U003,acesso_senha,P4,Senha expirada,Usuária não consegue entrar após expiração.,Orientada a redefinir pelo portal de autoatendimento.,fechado
+CH-2028,2026-10-02 09:10,2026-10-02 09:50,U005,vpn,P3,VPN erro 691,Cliente VPN exibe erro 691 ao conectar.,Senha expirada; redefinida pelo portal e conexão restabelecida.,fechado
+CH-2029,2026-10-15 11:30,2026-10-15 12:10,U001,impressora,P2,Impressora do 5º andar sem imprimir,Documentos ficam parados na fila.,Spooler reiniciado e fila limpa.,fechado
+CH-2030,2026-10-19 10:20,2026-10-19 13:20,U010,vpn,P3,VPN desconecta sozinha,Conexão VPN cai a cada poucos minutos.,Cliente VPN atualizado para a versão corrente.,fechado
+CH-2031,2026-10-19 16:00,2026-10-19 19:00,U010,impressora,P3,Impressora não imprime,Documentos ficam na fila sem imprimir.,Reinício do spooler e remoção de jobs travados.,fechado
+CH-2032,2026-11-04 10:05,2026-11-04 11:30,U007,wifi,P3,Wi-Fi desconectando,Notebook perde a conexão Wi-Fi várias vezes ao dia.,Reconexão à rede; usuário orientado a esquecer e adicionar a rede novamente.,fechado
+CH-2033,2026-11-05 10:00,2026-11-05 10:40,U015,acesso_senha,P4,Conta bloqueada,Bloqueio após tentativas incorretas.,Aguardou desbloqueio automático.,fechado
+CH-2034,2026-11-10 09:30,2026-11-10 10:20,U004,software,P4,Instalação do Docker Desktop,Solicitação de instalação de software de desenvolvimento.,Aprovado pelo gestor e Segurança; instalado pela equipe de TI.,fechado
+CH-2035,2026-11-12 14:15,2026-11-12 15:00,U007,wifi,P3,Wi-Fi instável novamente,Mesmo problema de desconexões frequentes.,Reinício do adaptador de rede; sem causa raiz identificada.,fechado
+CH-2036,2026-11-18 16:00,2026-11-18 16:45,U008,email,P3,Caixa de e-mail cheia,Não consegue enviar mensagens por limite de caixa.,Arquivamento de mensagens antigas.,fechado
+CH-2037,2026-11-21 08:40,2026-11-21 09:30,U007,wifi,P3,Queda de Wi-Fi,Notebook perde o Wi-Fi e só volta após reiniciar.,Reinício do notebook; problema persiste de forma intermitente.,fechado
+CH-2038,2026-11-26 15:20,,U014,desempenho,P3,Notebook muito lento,Lentidão geral ao abrir aplicativos.,,aberto
+CH-2039,2026-11-27 13:40,,U006,vpn,P3,VPN não conecta (vinculado ao INC-2041),Falha de autenticação ao conectar na VPN. Vinculado ao incidente em andamento.,,aberto
