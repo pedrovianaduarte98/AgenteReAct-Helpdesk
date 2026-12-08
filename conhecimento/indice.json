@@ -1,16 +1,16 @@
 {
   "arquivos": [
-    "kb_001_reset_senha.md",
-    "kb_002_vpn.md",
-    "kb_003_impressora.md",
-    "kb_004_email_outlook.md",
-    "kb_005_lentidao_notebook.md",
-    "kb_006_wifi.md",
-    "kb_007_conta_bloqueada_mfa.md",
-    "kb_008_software_e_privilegios.md",
-    "kb_009_phishing_incidentes_seguranca.md",
-    "kb_010_equipamento_danificado_garantia.md",
-    "politica_sla.md",
-    "politica_atendimento.md"
+    "kb_001_reset_senha.pdf",
+    "kb_002_vpn.pdf",
+    "kb_003_impressora.pdf",
+    "kb_004_email_outlook.pdf",
+    "kb_005_lentidao_notebook.pdf",
+    "kb_006_wifi.pdf",
+    "kb_007_conta_bloqueada_mfa.pdf",
+    "kb_008_software_e_privilegios.pdf",
+    "kb_009_phishing_incidentes_seguranca.pdf",
+    "kb_010_equipamento_danificado_garantia.pdf",
+    "politica_sla.pdf",
+    "politica_atendimento.pdf"
   ]
 }
